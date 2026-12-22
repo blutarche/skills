@@ -39,6 +39,7 @@ sequencing lives in [`workflows/`](../workflows/README.md), not here. Sources fo
 | [`delegate-coding`](engineering/delegate-coding/SKILL.md) | Hand a clear plan to a headless executor CLI (`cursor-agent`, `codex`, or a cheaper `claude`) while the brain model plans, verifies, and owns the merge. |
 | [`migration-numbering`](engineering/migration-numbering/SKILL.md) | Catch migration numbers that clash or sit below the base's highest before merge (`migcheck.sh`), renumber the unapplied side, and reset throwaway databases safely. |
 | [`heavy-runs`](engineering/heavy-runs/SKILL.md) | Serialize full suites, e2e, docker, and model-server runs across parallel agents with one machine-wide lock (`heavy.sh`), with one database per branch on a shared server. |
+| [`triage`](engineering/triage/SKILL.md) | Move incoming issues and external PRs through triage labels, verify claims, and write durable agent briefs. Manual `/command` only. |
 
 ## frontend — UI motion and feel
 
